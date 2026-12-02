@@ -38,7 +38,7 @@ interface ExperienceEntry {
 
 const EXPERIENCE: ExperienceEntry[] = [
   {
-    role: "Senior Front-End Developer",
+    role: "Senior Developer",
     company: "t-rize.io",
     link: "https://www.t-rize.io/",
     note: "Real-world asset tokenization platform, Montréal",
@@ -213,7 +213,7 @@ function App() {
             7+ years in startups, across <mark>operations and product engineering</mark>
           </p>
           <p className="home-role">
-            Senior Front-End Developer at T-RIZE, Montréal
+            Senior Developer at T-RIZE, Montréal
           </p>
         </div>
 
